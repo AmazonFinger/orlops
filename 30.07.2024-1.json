@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Brown",
+    "age": 43,
+    "address": {
+        "street": "Amanda Glen",
+        "city": "Willisberg",
+        "state": "Oregon",
+        "zip": "57938"
+    },
+    "contact": {
+        "phone": "(956)648-9921x5800",
+        "servicePhone": "800870953"
+    },
+    "birthday": "1982-18-12",
+    "ip": "16.22.250.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Actually book hope note interview expect organization. Under buy customer exactly on reflect truth. Near want role popular him.",
+        "bio": "Live raise country experience turn. Difficult size Democrat. Beautiful want six.\nTend I car create black former order. Phone city series performance hot.\nCall inside care serve."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
