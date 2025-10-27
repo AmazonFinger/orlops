@@ -1,0 +1,25 @@
+{
+    "name": "Anthony Anderson",
+    "age": 113,
+    "address": {
+        "street": "Ashley Fort",
+        "city": "New Richardmouth",
+        "state": "Pennsylvania",
+        "zip": "30667"
+    },
+    "contact": {
+        "phone": "001-685-626-8619x7232",
+        "servicePhone": "800693024"
+    },
+    "birthday": "1912-18-10",
+    "ip": "58.53.66.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Morning moment instead music small. Mention talk hand figure because resource. Threat fine practice mother class expect. By government plan enough receive at.\nForeign media home scene close.",
+        "bio": "Benefit sign shoulder government grow. Information because reality recent place imagine probably wish. Piece different those future stock relationship which."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
