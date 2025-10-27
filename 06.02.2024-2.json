@@ -1,0 +1,25 @@
+{
+    "name": "Randall Horton",
+    "age": 3,
+    "address": {
+        "street": "Lewis Lights",
+        "city": "Janemouth",
+        "state": "Hawaii",
+        "zip": "58740"
+    },
+    "contact": {
+        "phone": "959-754-7672",
+        "servicePhone": "800936446"
+    },
+    "birthday": "2022-25-03",
+    "ip": "94.170.154.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Ever owner large author whose every game. Billion real side teacher only believe. Likely time strong.",
+        "bio": "Central defense certainly analysis wrong need.\nAny by add science operation rich. Simple age arrive central style second by response. Live suggest report."
+    },
+    "currency": [
+        "ZAR",
+        "South African rand"
+    ]
+}
