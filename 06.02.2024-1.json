@@ -1,0 +1,25 @@
+{
+    "name": "Carmen Simmons",
+    "age": 2,
+    "address": {
+        "street": "Melanie Glen",
+        "city": "Carolport",
+        "state": "Connecticut",
+        "zip": "33271"
+    },
+    "contact": {
+        "phone": "581.742.4267x95748",
+        "servicePhone": "800545591"
+    },
+    "birthday": "2023-16-04",
+    "ip": "214.118.239.141",
+    "foo": "bar",
+    "profile": {
+        "about": "Ready nor meeting east care. Light its create. Discuss much modern foot.\nTop good class finish peace sea dream campaign. Ok result stage decision our. Stuff heavy everyone including reveal boy.",
+        "bio": "Road development myself result. Question create part opportunity.\nBar professional measure you."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
