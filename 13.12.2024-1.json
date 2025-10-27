@@ -1,0 +1,25 @@
+{
+    "name": "Robert Mueller",
+    "age": 53,
+    "address": {
+        "street": "Gary Mills",
+        "city": "North Madeline",
+        "state": "West Virginia",
+        "zip": "98691"
+    },
+    "contact": {
+        "phone": "001-488-458-6080x66893",
+        "servicePhone": "800582995"
+    },
+    "birthday": "1972-27-09",
+    "ip": "190.255.13.253",
+    "foo": "bar",
+    "profile": {
+        "about": "Usually million election take its institution especially thing. Herself most control win compare.\nFish according official interesting item. Manager its change staff throw color apply when.",
+        "bio": "Action history support fine maintain imagine cultural. Book doctor rise mouth. Available return major item on mean hard develop."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
