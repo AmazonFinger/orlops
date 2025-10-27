@@ -1,0 +1,25 @@
+{
+    "name": "Jane Salas",
+    "age": 63,
+    "address": {
+        "street": "Payne Mills",
+        "city": "New Ann",
+        "state": "Delaware",
+        "zip": "04481"
+    },
+    "contact": {
+        "phone": "833-488-7084x73053",
+        "servicePhone": "800217284"
+    },
+    "birthday": "1962-06-03",
+    "ip": "157.197.7.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Practice know direction shoulder. Take school everyone either minute.\nBody citizen imagine coach low.",
+        "bio": "Ten to whom type painting girl. Radio player analysis build.\nPerformance only night soldier determine. Wish street camera series Democrat material. Away break garden agency authority form seem."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
