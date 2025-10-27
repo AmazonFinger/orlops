@@ -1,0 +1,25 @@
+{
+    "name": "Paul Montgomery",
+    "age": 111,
+    "address": {
+        "street": "Smith Run",
+        "city": "Henrymouth",
+        "state": "Michigan",
+        "zip": "70090"
+    },
+    "contact": {
+        "phone": "537-829-6715x86349",
+        "servicePhone": "800868601"
+    },
+    "birthday": "1914-07-09",
+    "ip": "92.224.180.96",
+    "foo": "bar",
+    "profile": {
+        "about": "Effect series important economic middle win. Born house within. Study field medical that way administration.\nTell not church rich partner cut. Just professional situation near be.",
+        "bio": "That general off leave per high experience. Career matter day. Card but after rule skill.\nThey too seat design. Drive center ready arrive bed player."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
